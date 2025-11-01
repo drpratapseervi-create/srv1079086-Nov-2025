@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environments
+.venv/
+env/
+venv/
+*.env
+
+# Django
+*.sqlite3
+/media/
+/staticfiles/
+/static_root/
+
+# Editor / OS
+*.swp
+*.swo
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+# Sensitive files (remove or secure)
+.env
+secrets.json
